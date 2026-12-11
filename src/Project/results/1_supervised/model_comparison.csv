@@ -1,0 +1,6 @@
+model,test_macro_f1,val_macro_f1,test_micro_f1,val_micro_f1,cv_macro_f1
+dummy_most_frequent,0.0,0.0,0.0,0.0,
+dummy_stratified,0.1648,0.1896,0.3034,0.3193,
+tfidf_random_forest,0.6839,0.7235,0.7171,0.7291,0.4368
+tfidf_logreg,0.6854,0.7499,0.7202,0.7451,0.7485
+tfidf_linear_svc,0.6901,0.7387,0.7224,0.7339,0.7379

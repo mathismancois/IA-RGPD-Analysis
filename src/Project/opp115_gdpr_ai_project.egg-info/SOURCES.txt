@@ -1,0 +1,7 @@
+README.md
+setup.py
+opp115_gdpr_ai_project.egg-info/PKG-INFO
+opp115_gdpr_ai_project.egg-info/SOURCES.txt
+opp115_gdpr_ai_project.egg-info/dependency_links.txt
+opp115_gdpr_ai_project.egg-info/requires.txt
+opp115_gdpr_ai_project.egg-info/top_level.txt

@@ -1,0 +1,2 @@
+variant,val_macro_f1_mean,val_macro_f1_std,test_macro_f1_mean,test_macro_f1_std,test_micro_f1_mean,n_seeds,glove_coverage
+random,0.7285875681443849,0.005752069596007031,0.6615015380144316,0.01370839154516522,0.6988410797034824,3,

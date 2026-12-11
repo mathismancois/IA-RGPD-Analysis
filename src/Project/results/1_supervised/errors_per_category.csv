@@ -1,0 +1,11 @@
+,support,predicted,false_negatives,false_positives,threshold
+First Party Collection/Use,364,352,76,64,0.5
+Third Party Sharing/Collection,314,306,81,73,0.4
+User Choice/Control,158,129,66,37,0.65
+"User Access, Edit and Deletion",45,65,14,34,0.35
+Data Retention,27,28,13,14,0.45
+Data Security,79,115,20,56,0.35
+Policy Change,39,30,13,4,0.8
+Do Not Track,5,6,1,2,0.2
+International and Specific Audiences,72,71,15,14,0.35
+Other,431,466,118,153,0.4

@@ -1,0 +1,11 @@
+,cnn,tfidf_logreg,support,gap
+First Party Collection/Use,0.7819,0.8045,364,-0.0226
+Third Party Sharing/Collection,0.7395,0.7516,314,-0.0122
+User Choice/Control,0.6671,0.6411,158,0.026
+"User Access, Edit and Deletion",0.526,0.5636,45,-0.0376
+Data Retention,0.4198,0.5091,27,-0.0893
+Data Security,0.585,0.6082,79,-0.0233
+Policy Change,0.6605,0.7536,39,-0.0931
+Do Not Track,0.8418,0.7273,5,0.1145
+International and Specific Audiences,0.7163,0.7972,72,-0.0809
+Other,0.6772,0.6979,431,-0.0207

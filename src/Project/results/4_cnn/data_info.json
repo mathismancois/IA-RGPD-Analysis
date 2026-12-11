@@ -1,0 +1,7 @@
+{
+  "device": "CPU",
+  "vocab_size": 3647,
+  "unknown_rate_test": 0.03278112784028053,
+  "glove_coverage": null,
+  "quick": false
+}

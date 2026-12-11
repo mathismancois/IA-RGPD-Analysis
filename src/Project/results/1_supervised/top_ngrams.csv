@@ -1,0 +1,151 @@
+category,rank,ngram,coefficient
+First Party Collection/Use,1,collect,6.7204
+First Party Collection/Use,2,and,5.4778
+First Party Collection/Use,3,use,4.9826
+First Party Collection/Use,4,cookies,4.6875
+First Party Collection/Use,5,send,4.5329
+First Party Collection/Use,6,only,4.5112
+First Party Collection/Use,7,from,4.5073
+First Party Collection/Use,8,collected,4.4927
+First Party Collection/Use,9,number,4.3449
+First Party Collection/Use,10,promotions,4.0993
+First Party Collection/Use,11,customize,4.0378
+First Party Collection/Use,12,personalized,4.0085
+First Party Collection/Use,13,improve,3.9976
+First Party Collection/Use,14,store,3.8891
+First Party Collection/Use,15,ip,3.7955
+Third Party Sharing/Collection,1,share,10.3114
+Third Party Sharing/Collection,2,disclose,8.6931
+Third Party Sharing/Collection,3,advertisers,8.5072
+Third Party Sharing/Collection,4,third,7.9042
+Third Party Sharing/Collection,5,companies,6.6606
+Third Party Sharing/Collection,6,providers,6.5864
+Third Party Sharing/Collection,7,party,5.8957
+Third Party Sharing/Collection,8,shared,5.6612
+Third Party Sharing/Collection,9,sell,5.3693
+Third Party Sharing/Collection,10,with,5.3414
+Third Party Sharing/Collection,11,may,5.125
+Third Party Sharing/Collection,12,analytics,4.9285
+Third Party Sharing/Collection,13,behalf,4.6784
+Third Party Sharing/Collection,14,partner,4.4626
+Third Party Sharing/Collection,15,partners,4.3319
+User Choice/Control,1,opt,8.3315
+User Choice/Control,2,you,7.2259
+User Choice/Control,3,want,6.7114
+User Choice/Control,4,option,6.6209
+User Choice/Control,5,out,6.2286
+User Choice/Control,6,not,6.1122
+User Choice/Control,7,receiving,5.6021
+User Choice/Control,8,unsubscribe,5.5844
+User Choice/Control,9,cookies,5.3825
+User Choice/Control,10,agree,5.2878
+User Choice/Control,11,permission,4.9536
+User Choice/Control,12,your,4.7918
+User Choice/Control,13,choose,4.7191
+User Choice/Control,14,database,4.6334
+User Choice/Control,15,receive,4.6142
+"User Access, Edit and Deletion",1,delete,9.2274
+"User Access, Edit and Deletion",2,update,8.2522
+"User Access, Edit and Deletion",3,correct,7.1996
+"User Access, Edit and Deletion",4,account,6.6736
+"User Access, Edit and Deletion",5,request,6.3578
+"User Access, Edit and Deletion",6,change,6.1688
+"User Access, Edit and Deletion",7,edit,5.5209
+"User Access, Edit and Deletion",8,wish,5.3604
+"User Access, Edit and Deletion",9,access,5.2635
+"User Access, Edit and Deletion",10,database,5.1434
+"User Access, Edit and Deletion",11,your,5.1049
+"User Access, Edit and Deletion",12,deleted,5.0507
+"User Access, Edit and Deletion",13,profile,4.9152
+"User Access, Edit and Deletion",14,images,4.8311
+"User Access, Edit and Deletion",15,section,4.7007
+Data Retention,1,retain,12.4567
+Data Retention,2,store,10.4589
+Data Retention,3,retained,7.9089
+Data Retention,4,after,6.7551
+Data Retention,5,delete,6.681
+Data Retention,6,keep,6.6728
+Data Retention,7,friend,6.2418
+Data Retention,8,database,5.6834
+Data Retention,9,indefinitely,5.4168
+Data Retention,10,retention,4.9692
+Data Retention,11,90,4.6674
+Data Retention,12,records,4.5697
+Data Retention,13,account,4.4469
+Data Retention,14,temporary,4.4204
+Data Retention,15,sns,4.3871
+Data Security,1,security,11.4313
+Data Security,2,secure,7.7213
+Data Security,3,protect,7.5588
+Data Security,4,unauthorized,5.4191
+Data Security,5,notify,5.2084
+Data Security,6,confidentiality,5.1711
+Data Security,7,anonymously,4.8062
+Data Security,8,is,4.7244
+Data Security,9,access,4.4369
+Data Security,10,password,4.4213
+Data Security,11,outside,4.42
+Data Security,12,protecting,4.3814
+Data Security,13,reasonable,4.3158
+Data Security,14,measures,4.2883
+Data Security,15,safeguards,4.251
+Policy Change,1,changes,12.9206
+Policy Change,2,revised,6.7586
+Policy Change,3,last,6.0857
+Policy Change,4,effective,5.8685
+Policy Change,5,date,5.3957
+Policy Change,6,notice,5.3779
+Policy Change,7,updated,5.3326
+Policy Change,8,19,5.3004
+Policy Change,9,2014,4.7987
+Policy Change,10,here,4.5904
+Policy Change,11,2015,4.5851
+Policy Change,12,acceptance,4.3895
+Policy Change,13,time,4.2229
+Policy Change,14,will,4.0575
+Policy Change,15,govern,3.9195
+Do Not Track,1,track,11.3703
+Do Not Track,2,signals,7.1885
+Do Not Track,3,do,6.5039
+Do Not Track,4,not,5.4408
+Do Not Track,5,currently,4.6607
+Do Not Track,6,tracking,4.3986
+Do Not Track,7,browser,4.28
+Do Not Track,8,respond,4.2191
+Do Not Track,9,dnt,4.2075
+Do Not Track,10,browsers,2.7889
+Do Not Track,11,because,2.4607
+Do Not Track,12,applications,2.4352
+Do Not Track,13,requests,2.4228
+Do Not Track,14,platforms,2.1327
+Do Not Track,15,signal,2.1131
+International and Specific Audiences,1,children,12.5911
+International and Specific Audiences,2,california,10.9458
+International and Specific Audiences,3,child,9.8891
+International and Specific Audiences,4,childs,6.7995
+International and Specific Audiences,5,age,6.4456
+International and Specific Audiences,6,parents,6.0865
+International and Specific Audiences,7,residents,5.913
+International and Specific Audiences,8,13,5.4511
+International and Specific Audiences,9,anonymously,5.2194
+International and Specific Audiences,10,childrens,5.1269
+International and Specific Audiences,11,international,4.8788
+International and Specific Audiences,12,states,4.7486
+International and Specific Audiences,13,united,4.6566
+International and Specific Audiences,14,under,4.5782
+International and Specific Audiences,15,deleted,4.362
+Other,1,privacy,6.504
+Other,2,com,5.7812
+Other,3,please,5.3144
+Other,4,control,4.5539
+Other,5,click,4.5059
+Other,6,following,4.3478
+Other,7,questions,4.3166
+Other,8,policy,4.2349
+Other,9,links,4.1618
+Other,10,responsible,4.0367
+Other,11,governed,3.9981
+Other,12,how,3.7329
+Other,13,associated,3.6701
+Other,14,be,3.6514
+Other,15,cancel,3.6495

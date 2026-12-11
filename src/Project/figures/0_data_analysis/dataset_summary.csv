@@ -1,0 +1,13 @@
+,train,val,test,total
+policies,80,12,23,115
+segments,2529,365,898,3792
+First Party Collection/Use,992,165,364,1521
+Third Party Sharing/Collection,737,135,314,1186
+User Choice/Control,404,70,158,632
+"User Access, Edit and Deletion",160,26,45,231
+Data Retention,111,18,27,156
+Data Security,251,45,79,375
+Policy Change,130,23,39,192
+Do Not Track,24,3,5,32
+International and Specific Audiences,249,32,72,353
+Other,1164,167,431,1762

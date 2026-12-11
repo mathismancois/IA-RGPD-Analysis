@@ -1,0 +1,80 @@
+{
+  "logreg": {
+    "label": "TF-IDF + LogReg",
+    "best_params": {
+      "clf__estimator__C": "10",
+      "clf__estimator__class_weight": "balanced",
+      "tfidf__min_df": "2",
+      "tfidf__ngram_range": "(1, 1)"
+    },
+    "cv_macro_f1": 0.7485317940623524,
+    "val_macro_f1": 0.7498795026565077,
+    "test_macro_f1": 0.6854152396152837,
+    "test_micro_f1": 0.720180528691167,
+    "thresholds": [
+      0.5,
+      0.4,
+      0.65,
+      0.35,
+      0.45,
+      0.35,
+      0.8,
+      0.2,
+      0.35,
+      0.4
+    ],
+    "grid_search_seconds": 36.3
+  },
+  "linear_svc": {
+    "label": "TF-IDF + LinearSVC",
+    "best_params": {
+      "clf__estimator__C": "0.1",
+      "clf__estimator__class_weight": "balanced",
+      "tfidf__min_df": "2",
+      "tfidf__ngram_range": "(1, 1)"
+    },
+    "cv_macro_f1": 0.7378978430051534,
+    "val_macro_f1": 0.7387144811424567,
+    "test_macro_f1": 0.6900810704280477,
+    "test_micro_f1": 0.7223769730733519,
+    "thresholds": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.45,
+      0.55,
+      0.45,
+      0.5,
+      0.45
+    ],
+    "grid_search_seconds": 20.1
+  },
+  "random_forest": {
+    "label": "TF-IDF + Random Forest",
+    "best_params": {
+      "clf__class_weight": "None",
+      "clf__min_samples_leaf": "1",
+      "tfidf__min_df": "2",
+      "tfidf__ngram_range": "(1, 2)"
+    },
+    "cv_macro_f1": 0.43681725513913827,
+    "val_macro_f1": 0.7234649791502817,
+    "test_macro_f1": 0.6839058502834846,
+    "test_micro_f1": 0.7170851194121249,
+    "thresholds": [
+      0.35,
+      0.3,
+      0.25,
+      0.15,
+      0.05,
+      0.15,
+      0.2,
+      0.15,
+      0.2,
+      0.35
+    ],
+    "grid_search_seconds": 143.8
+  }
+}

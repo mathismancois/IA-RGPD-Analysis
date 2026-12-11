@@ -1,0 +1,28 @@
+Metadata-Version: 2.4
+Name: opp115-gdpr-ai-project
+Version: 0.1.0
+Summary: Intro to AI Final Project: Multi-label classification and GDPR vigilance clustering on OPP-115
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: scikit-learn>=1.3.0
+Requires-Dist: matplotlib>=3.7.0
+Provides-Extra: nlp
+Requires-Dist: datasets>=2.14.0; extra == "nlp"
+Requires-Dist: transformers>=4.35.0; extra == "nlp"
+Requires-Dist: torch>=2.0.0; extra == "nlp"
+Provides-Extra: viz
+Requires-Dist: umap-learn>=0.5.4; extra == "viz"
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+Authors      : Maxim SCHWARTZ et Mathis MANCOIS
+
+DataSet used : OPP-115, RGPD baseds
+
+Last version : 20/11/2026
